@@ -1,0 +1,14 @@
+tests/Rules/Deprecations/FetchingDeprecatedConstRuleTest.php
+  h_53f8f6db02589e 90
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "501387ab95b67eb1699e1aa6e21a0c7d35c1d6e1",
+  "prompts": {},
+  "humans": {
+    "h_53f8f6db02589e": {
+      "author": "Markus Staab <markus.staab@redaxo.de>"
+    }
+  }
+}
