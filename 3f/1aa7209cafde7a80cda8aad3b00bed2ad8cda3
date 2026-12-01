@@ -1,0 +1,22 @@
+tests/Rules/Deprecations/FetchingDeprecatedConstRuleTest.php
+  s_73fd1126bf3b60::t_a58106d37b2d53 90,99-101
+  s_73fd1126bf3b60::t_b7fd369832c98a 102
+tests/Rules/Deprecations/data/fetching-deprecated-const-php86.php
+  s_73fd1126bf3b60::t_a58106d37b2d53 6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3f1aa7209cafde7a80cda8aad3b00bed2ad8cda3",
+  "prompts": {},
+  "sessions": {
+    "s_73fd1126bf3b60": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "d06b3d22-8bd8-4cb2-a913-471de08850c0",
+        "model": "unknown"
+      },
+      "human_author": "Markus Staab <markus.staab@redaxo.de>"
+    }
+  }
+}
